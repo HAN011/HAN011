@@ -29,7 +29,7 @@
       </a>
     </td>
     <td width="62%" valign="top">
-      <strong>五连杆闭链双轮腿机器人（R4 / H7）</strong> · <em>RM2025 冠军 &amp; 步兵一等奖</em><br>
+      <strong>五连杆闭链双轮腿机器人（R4 / H7）</strong> · <em>RM2025 步兵一等奖</em><br>
       <sub>2024.09 – 2025.06</sub><br><br>
       • 打通建模仿真 → STM32 实物控制全链路（VMC + LQR + Kalman 观测）<br>
       • 非对称构型工作空间 <strong>+22%</strong>、20 cm 越障成功率 <strong>&gt; 90%</strong>、支撑力峰值 <strong>&lt; 30 N</strong><br>
