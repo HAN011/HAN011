@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 106" width="720" height="212" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif">
+<title>TrackFall · 跌倒检测</title>
+<rect width="360" height="106" fill="#101a31"/>
+<g color="#f5b7bb"><svg x="31" y="33" width="40" height="40"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5M7 12l3-3h4l3 3-3 3h-4z"/><path d="M12 11v2"/></svg></g>
+<text x="92" y="44" font-size="28" font-weight="680" fill="#fff6e2">TrackFall</text>
+<text x="92" y="78" font-size="23" font-weight="500" fill="#d0d7ec">跌倒检测</text>
+<path d="M301 61l18-18m-16 0h16v16" stroke="#f5b7bb" stroke-width="3" fill="none"/>
+</svg>

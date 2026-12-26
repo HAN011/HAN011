@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 220 112" width="440" height="224" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif">
+<title>Webots · 轮腿仿真</title>
+<rect width="220" height="112" fill="#101a31"/>
+<g color="#87e0d5"><svg x="11" y="22" width="31" height="31"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zm0 20V12L3 7m9 5 9-5M7.5 4.5l9 5"/></svg></g>
+<text x="52" y="49" font-size="31" font-weight="700" fill="#fff6e2">Webots</text>
+<text x="52" y="88" font-size="26" font-weight="500" fill="#d0d7ec">轮腿仿真</text>
+</svg>

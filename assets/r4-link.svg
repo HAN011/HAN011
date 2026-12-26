@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 106" width="720" height="212" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif">
+<title>R4 · 轮腿机器人</title>
+<rect width="360" height="106" fill="#101a31"/>
+<g color="#ffc86e"><svg x="31" y="33" width="40" height="40"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 12V6h16v6H4zm2 2v3m12-3v3M12 6V3m-2 0h4M4 16h5v5H4zm11 0h5v5h-5z"/><path d="M8 9h2m4 0h2"/></svg></g>
+<text x="92" y="44" font-size="28" font-weight="680" fill="#fff6e2">R4</text>
+<text x="92" y="78" font-size="23" font-weight="500" fill="#d0d7ec">轮腿机器人</text>
+<path d="M301 61l18-18m-16 0h16v16" stroke="#ffc86e" stroke-width="3" fill="none"/>
+</svg>
