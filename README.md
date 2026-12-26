@@ -25,7 +25,7 @@
   <tr>
     <td width="38%" align="center">
       <a href="https://github.com/Alliance-EC/WheelLeg_H7">
-        <img src="assets/r4.gif" width="100%" alt="五连杆闭链双轮腿机器人演示">
+        <img src="assets/r4.gif" width="100%" alt="R4 轮腿机器人 MuJoCo 跳跃与 20 cm 登阶演示">
       </a>
     </td>
     <td width="62%" valign="top">
@@ -38,19 +38,6 @@
       <a href="https://github.com/Alliance-EC/serial_legged_robot">serial_legged_robot</a> ·
       <a href="https://github.com/HAN011/wheelleg-classical-control/blob/integration/r4-classical-control/mujoco/r4-integrated-function-demo.mp4">MuJoCo 视频</a> ·
       <a href="https://github.com/HAN011/wheelleg-classical-control/blob/integration/r4-classical-control/isaacsim/r4-isaacsim-dynamic051-full-demo.mp4">Isaac Sim 视频</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <strong>RMCS-WheelLeg · 轮腿 Sim2Real 与多控制器部署平台</strong> · <em>C++ / ROS2 / EtherCAT</em><br>
-      <sub>2026.12 – 至今 · <a href="https://github.com/HAN011/RMCS-WheelLeg">github.com/HAN011/RMCS-WheelLeg</a></sub><br><br>
-      • 打通 <strong>LQR / MPC（63 ms 预测时域）→ RL（50 Hz）</strong> 链路与 <strong>EtherCAT 500 µs / 1 kHz</strong> 通信，完成实车 <code>LQR → RL</code> 切换（10,000 拍反馈回读零掉线；带动力 RL 云台跟随按实车验收推进）<br>
-      • 完成 <strong>1,591 点</strong>接管稳定域极坐标扫描、<strong>151 窗口 Real2Sim 辨识</strong>（角度 RMSE <code>1.332° → 0.676°</code>）与底盘碰撞外壳校准（偏差中位数 <code>44.64 → 0.38 mm</code>，离线候选）<br>
-      • 构建 119D 纯机载观测多技能统一策略（平动 / 小陀螺 / 跳跃，固定 375 mm），ONNX 与 PyTorch 在 78,240 帧最大误差 <strong><code>3.81×10⁻⁶</code></strong>；102 项多工况基准测试通过 <strong>80 项</strong>（平动 <code>42/42</code>、跳跃 <code>12/12</code>、小陀螺稳态双轴峰 <code>1.465°</code>）<br>
-      • 真实多凸包云台碰撞下完成 <strong>8 方位 + 180° 仰翻</strong>倒地自起并切入统一策略接管（代表样本，尚未实车部署）<br><br>
-      <a href="https://github.com/HAN011/RMCS-WheelLeg/tree/wheelleg/lqr">lqr</a> ·
-      <a href="https://github.com/HAN011/RMCS-WheelLeg/tree/wheelleg/lqr-rl">lqr-rl</a> ·
-      <a href="https://github.com/HAN011/RMCS-WheelLeg/tree/wheelleg/mpc">mpc</a>
     </td>
   </tr>
   <tr>
